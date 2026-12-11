@@ -1,0 +1,6 @@
+{
+  "name": "Bread Finance",
+  "description": "Personal Loans, Business Loans & Insurance with transparent digital sanctions up to ₹40 Lakhs at a fixed 1% monthly rate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

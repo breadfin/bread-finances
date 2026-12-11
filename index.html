@@ -1,228 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#062a4e" />
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/1796947474786_776221aa.jpg" />
     <title>Bread Finance | Personal Loans, Business Loans &amp; Insurance</title>
+    <meta
+      name="description"
+      content="Transparent digital personal and business loans up to ₹40 Lakhs at a fixed 1% monthly (11.9% p.a.) reducing rate with zero hidden fees."
+    />
+    <meta property="og:title" content="Bread Finance | Personal Loans, Business Loans &amp; Insurance" />
+    <meta
+      property="og:description"
+      content="Transparent digital personal and business loans up to ₹40 Lakhs at a fixed 1% monthly (11.9% p.a.) reducing rate."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <style>
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      body {
-        font-family: 'Plus Jakarta Sans', sans-serif;
-        background: #f4f7fb;
-        color: #0f172a;
-      }
-
-      /* 1. BF Splash Screen */
-      #bf-splash {
-        position: fixed;
-        inset: 0;
-        background: #ffffff;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        z-index: 9999;
-        transition: opacity 0.45s ease, visibility 0.45s ease;
-      }
-
-      #bf-splash.hide {
-        opacity: 0;
-        visibility: hidden;
-      }
-
-      /* 2. Main Page Container */
-      #main-content {
-        opacity: 0;
-        transition: opacity 0.4s ease;
-        max-width: 680px;
-        margin: 0 auto;
-        padding: 20px 16px 48px;
-      }
-
-      #main-content.show {
-        opacity: 1;
-      }
-
-      .card {
-        background: #ffffff;
-        border-radius: 16px;
-        padding: 20px;
-        box-shadow: 0 8px 24px rgba(6, 42, 78, 0.08);
-        margin-bottom: 20px;
-      }
-
-      .card h2 {
-        font-size: 22px;
-        font-weight: 800;
-        color: #0f172a;
-        margin-bottom: 10px;
-      }
-
-      .card p {
-        font-size: 14px;
-        line-height: 1.6;
-        color: #475569;
-        margin-bottom: 14px;
-      }
-
-      .benefits-list {
-        list-style: none;
-        display: grid;
-        gap: 10px;
-        font-size: 14px;
-        color: #1e293b;
-        font-weight: 500;
-      }
-
-      .banner-box {
-        background: #0f5c5c;
-        color: #ffffff;
-        border-radius: 14px;
-        padding: 16px;
-        font-size: 14px;
-        font-weight: 600;
-        line-height: 1.5;
-        margin-top: 16px;
-      }
-
-      .calc-box {
-        text-align: center;
-        padding: 24px 16px;
-      }
-
-      .calc-tag {
-        font-size: 11px;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        color: #64748b;
-        text-transform: uppercase;
-        margin-bottom: 6px;
-      }
-
-      .calc-title {
-        font-size: 20px;
-        font-weight: 800;
-        color: #0f172a;
-        margin-bottom: 6px;
-      }
-
-      .calc-sub {
-        font-size: 13px;
-        color: #64748b;
-      }
-
-      /* Download Button Section at Bottom */
-      .download-wrap {
-        text-align: center;
-        margin-top: 24px;
-      }
-
-      .download-btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 100%;
-        max-width: 420px;
-        padding: 15px 24px;
-        border-radius: 12px;
-        background: linear-gradient(135deg, #062a4e 0%, #0d4b88 100%);
-        color: #ffffff;
-        font-size: 16px;
-        font-weight: 700;
-        text-decoration: none;
-        box-shadow: 0 10px 22px rgba(6, 42, 78, 0.25);
-      }
-
-      .download-btn:active {
-        transform: scale(0.99);
-      }
-    </style>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body>
-    <!-- Step 1: High-Quality BF Logo Screen -->
-    <div id="bf-splash" aria-label="Bread Finance Logo">
-      <svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="bfBg" x1="16" y1="16" x2="144" y2="144" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#0b4f94" />
-            <stop offset="100%" stop-color="#041e3a" />
-          </linearGradient>
-        </defs>
-        <rect x="16" y="16" width="128" height="128" rx="28" fill="url(#bfBg)" />
-        <!-- Pixel / Crisp BF Emblem -->
-        <g fill="#ffffff">
-          <!-- B -->
-          <rect x="36" y="48" width="10" height="64" rx="2" />
-          <rect x="46" y="48" width="22" height="10" rx="2" />
-          <rect x="64" y="58" width="10" height="16" rx="2" />
-          <rect x="46" y="74" width="20" height="10" rx="2" />
-          <rect x="66" y="84" width="10" height="18" rx="2" />
-          <rect x="46" y="102" width="22" height="10" rx="2" />
-
-          <!-- F -->
-          <rect x="86" y="48" width="10" height="64" rx="2" />
-          <rect x="96" y="48" width="28" height="10" rx="2" />
-          <rect x="96" y="74" width="22" height="10" rx="2" />
-        </g>
-      </svg>
-    </div>
-
-    <!-- Step 2: Bread Finance Content -->
-    <main id="main-content">
-      <section class="card">
-        <h2>Benefits of a Bread Loan</h2>
-        <p>
-          A Bread Loan is a transparent digital financing option to help pay for planned and unplanned expenses. With sanctions up to ₹40 Lakhs and a fixed 1% monthly reducing rate, you stay completely in control.
-        </p>
-        <ul class="benefits-list">
-          <li>• No application or origination fees</li>
-          <li>• No hidden prepayment penalties</li>
-          <li>• Fast paperless e-KYC decisions in 30 minutes</li>
-          <li>• Fixed rates as low as 1% monthly (11.9% p.a.)</li>
-        </ul>
-        <div class="banner-box">
-          A fixed-rate loan could help free you from high-interest debt with predictable monthly EMIs!
-        </div>
-      </section>
-
-      <section class="card calc-box">
-        <div class="calc-tag">Instant Estimator</div>
-        <div class="calc-title">Quick Loan EMI Calculator</div>
-        <div class="calc-sub">Select your desired loan amount and tenure (1% monthly / 11.9% yearly reducing balance)</div>
-      </section>
-
-      <div id="root"></div>
-
-      <!-- Step 3: Download Button at the Bottom -->
-      <div class="download-wrap">
-        <a
-          href="https://github.com/breadfin/bread-finances/releases/download/V1.0/Bread.finance.apk"
-          download="Bread.finance.apk"
-          class="download-btn"
-        >
-          Bread Finance App Download
-        </a>
-      </div>
-    </main>
-
-    <script>
-      window.addEventListener("load", function () {
-        setTimeout(function () {
-          var splash = document.getElementById("bf-splash");
-          var main = document.getElementById("main-content");
-          if (splash) splash.classList.add("hide");
-          if (main) main.classList.add("show");
-        }, 1200);
-      });
-    </script>
+  <body class="bg-white text-slate-900 antialiased selection:bg-teal-100 selection:text-teal-950">
+    <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
